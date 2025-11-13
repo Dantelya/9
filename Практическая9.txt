@@ -1,0 +1,26 @@
+using namespace std;
+#include <iostream>
+
+int main() {
+	setlocale(0, "");
+	int number;
+	int i = 0;
+	cout << "Введите число от 1 до 15: " << endl;
+	cin >> number;
+	if (number == 0) {
+		cout << "Завершение программы." << endl;
+			return 0;
+	}
+	if (number < 0) {
+		cout << "Ошибка.Число меньше нуля!" << endl;
+		return 0;
+	}
+	if (number > 15) {
+		cout << "Ошибка.Число больше 15!" << endl;
+		return 0;
+	}
+	while (i < number) {
+		i++;
+		cout << "Цикл отработал. Круг" << i << endl;
+	}
+}
